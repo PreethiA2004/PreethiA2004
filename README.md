@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Preethi 👋
 
-<!--
-**PreethiA2004/PreethiA2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student  
+💻 Aspiring Frontend Developer  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+HTML  
+CSS  
+JavaScript  
+GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+
+🌦 Weather Forecast Application  
+https://preethia2004.github.io/Weather-Forecast-Application/
+
+✅ Todo List Web Application  
+https://preethia2004.github.io/To-Do-List-Web-Application/
+
+## 📫 Connect with me
+💼 [LinkedIn](https://www.linkedin.com/)
